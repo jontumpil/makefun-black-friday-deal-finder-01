@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealRadar — Black Friday Deal Finder 2026</title>
+<meta name="description" content="40 Black Friday and Cyber Monday deals, each found and price-checked by hand, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <p class="logo">Deal<span>Radar</span></p>
+  <h1>Black Friday deals, checked one by one.</h1>
+  <p class="tag">Every price below was read at a named store or in a deals source that names the store, on Nov 28, 2026. Each deal carries a verdict — lowest ever, strong, fair, or weak — and the evidence behind it.</p>
+</header>
+
+<main id="browser">
+  <section class="controls" aria-label="Deal filters">
+    <input id="q" type="search" placeholder="Search products, stores…" aria-label="Search deals">
+    <div id="chips" class="chips" role="group" aria-label="Category"></div>
+    <div class="row">
+      <label>Store <select id="store"></select></label>
+      <label>Discount
+        <select id="min">
+          <option value="0">Any</option>
+          <option value="30">30%+</option>
+          <option value="50">50%+</option>
+        </select>
+      </label>
+      <label>Verdict
+        <select id="verdict">
+          <option value="All">All</option>
+          <option value="low">Lowest ever</option>
+          <option value="strong">Strong deal</option>
+          <option value="fair">Fair price</option>
+          <option value="weak">Weak — skip it</option>
+        </select>
+      </label>
+      <label>Sort
+        <select id="sort">
+          <option value="score">Best score</option>
+          <option value="pct">Biggest % off</option>
+          <option value="saving">Biggest $ saving</option>
+          <option value="price">Lowest price</option>
+        </select>
+      </label>
+    </div>
+  </section>
+  <p id="count" class="count"></p>
+  <section id="grid" class="grid" aria-label="Deals"></section>
+</main>
+
+<main id="detail" hidden></main>
+
+<footer>
+  <p><strong>How DealRadar works.</strong> A deal only lands here after its price was read in a source that names the store — retailer Black Friday lists reported by the Providence Journal, 9to5Toys' and 9to5Mac's deal desks, Mashable's shopping team and the Benzinga deal wire. The percent off is computed from the two prices on the card, never copied from an ad. "Lowest ever" means a tracker flagged an all-time low; where a "was" price is a launch MSRP nobody pays, the verdict says so. Black Friday prices move by the hour, so confirm the price on the store page before you pay. Sale windows: most run through Cyber Monday, Nov 30, 2026, or while stock lasts.</p>
+  <p class="fine">DealRadar is an independent finder, not a store. Store names belong to their owners; links go to each store's own site.</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
