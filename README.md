@@ -1,5 +1,8 @@
 # DealRadar — Black Friday Deal Finder
 
+[![make.fun · black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/jontumpil/makefun-black-friday-deal-finder-01/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/jontumpil/makefun-black-friday-deal-finder-01/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 [![License](https://img.shields.io/github/license/jontumpil/makefun-black-friday-deal-finder-01)](https://github.com/jontumpil/makefun-black-friday-deal-finder-01/blob/main/LICENSE)
 [![Last commit](https://img.shields.io/github/last-commit/jontumpil/makefun-black-friday-deal-finder-01)](https://github.com/jontumpil/makefun-black-friday-deal-finder-01/commits/main)
 
